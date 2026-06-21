@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VendimIA | Tecnología para el viñedo inteligente</title>
+
+<!-- ============================================================
+     BOOTSTRAP 5.3 vía CDN (requisito: uso de Bootstrap por CDN)
+     ============================================================ -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,900&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     COMPONENTE BOOTSTRAP 1: NAVBAR (con navbar-toggler para responsive)
+     ============================================================ -->
+<nav class="navbar navbar-expand-lg navbar-vendimia sticky-top py-3">
+  <div class="container">
+    <a class="navbar-brand" href="#inicio"><i class="bi bi-flower2 me-2"></i>Vendim<span class="text-gold-accent">IA</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menú">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+        <li class="nav-item"><a class="nav-link" href="#ciclo">El ciclo</a></li>
+        <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="#preguntas">Preguntas</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        <li class="nav-item mt-2 mt-lg-0">
+          <button class="btn btn-gold w-100" data-bs-toggle="modal" data-bs-target="#demoModal">Solicitar demo</button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================================================
+     HERO — usa el SISTEMA DE GRILLAS (container / row / col-lg-*)
+     ============================================================ -->
+<header class="hero-section" id="inicio">
+  <div class="container py-5">
+    <div class="row align-items-center gy-5 py-4">
+      <div class="col-lg-6">
+        <span class="badge-eyebrow">Mendoza · Agro-tech</span>
+        <h1 class="mt-3">La vendimia, medida en datos.</h1>
+        <p class="lead mt-3">
+          Sensores en el viñedo, modelos de predicción de cosecha y trazabilidad digital,
+          pensados junto a ingenieros agrónomos para fincas y bodegas de Mendoza.
+        </p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <button class="btn btn-wine btn-lg" data-bs-toggle="modal" data-bs-target="#demoModal">
+            <i class="bi bi-calendar-check me-1"></i> Solicitar demo
+          </button>
+          <a href="#servicios" class="btn btn-outline-wine btn-lg" style="border-color: rgba(255,255,255,.6); color:#fff;">
+            Ver soluciones
+          </a>
+        </div>
+
+        <div class="d-flex flex-wrap gap-4 mt-5 hero-stats">
+          <div><span class="stat-number">120+</span><span class="stat-label">hectáreas monitoreadas</span></div>
+          <div><span class="stat-number">98%</span><span class="stat-label">precisión en predicción de cosecha</span></div>
+          <div><span class="stat-number">24/7</span><span class="stat-label">monitoreo en tiempo real</span></div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="hero-visual">
+          <i class="bi bi-flower3"></i>
+          <i class="bi bi-droplet"></i>
+          <i class="bi bi-flower3"></i>
+          <i class="bi bi-thermometer-half"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============================================================
+     EL CICLO DE LA VID — elemento distintivo de la página
+     (la numeración 01–04 es real: son etapas fenológicas en orden)
+     ============================================================ -->
+<section class="cycle-section py-5" id="ciclo">
+  <div class="container">
+    <h2 class="section-title text-center">El ciclo de la vid, acompañado paso a paso</h2>
+    <p class="section-subtitle text-center">Cuatro etapas reales del viñedo, cuatro formas en que la tecnología suma.</p>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 mt-4">
+      <div class="col">
+        <div class="cycle-stage">
+          <span class="cycle-index">01</span>
+          <i class="bi bi-cloud-snow"></i>
+          <h3>Brotación</h3>
+          <p>Estaciones meteorológicas y sensores de suelo anticipan heladas tardías y activan alertas tempranas.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="cycle-stage">
+          <span class="cycle-index">02</span>
+          <i class="bi bi-flower1"></i>
+          <h3>Floración</h3>
+          <p>Modelos predictivos estiman el cuajado y proyectan el rendimiento esperado por cuartel.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="cycle-stage">
+          <span class="cycle-index">03</span>
+          <i class="bi bi-sun"></i>
+          <h3>Envero</h3>
+          <p>Imágenes satelitales y NDVI siguen el cambio de color del grano, cuartel por cuartel.</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="cycle-stage">
+          <span class="cycle-index">04</span>
+          <i class="bi bi-basket"></i>
+          <h3>Vendimia</h3>
+          <p>Trazabilidad digital registra cada lote desde la planta hasta la bodega, listo para exportar.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     COMPONENTE BOOTSTRAP 2: CARDS — Servicios / características
+     ============================================================ -->
+<section class="services-section py-5" id="servicios" style="background:#fff;">
+  <div class="container">
+    <h2 class="section-title text-center">Soluciones para tu viñedo</h2>
+    <p class="section-subtitle text-center">Todo lo necesario para decidir con datos, de la finca a la bodega.</p>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 mt-4">
+      <div class="col">
+        <div class="card service-card h-100">
+          <div class="card-body">
+            <div class="service-icon"><i class="bi bi-thermometer-half"></i></div>
+            <h3 class="card-title h5">Monitoreo de suelo y clima</h3>
+            <p class="card-text">Sensores IoT que miden humedad, temperatura y radiación en cada cuartel, las 24 horas.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card service-card h-100">
+          <div class="card-body">
+            <span class="badge text-bg-warning float-end">Nuevo</span>
+            <div class="service-icon"><i class="bi bi-graph-up-arrow"></i></div>
+            <h3 class="card-title h5">Predicción de cosecha con IA</h3>
+            <p class="card-text">Modelos entrenados con datos históricos de la zona para estimar rendimiento y fecha óptima.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card service-card h-100">
+          <div class="card-body">
+            <div class="service-icon"><i class="bi bi-building"></i></div>
+            <h3 class="card-title h5">Gestión de bodega</h3>
+            <p class="card-text">Seguimiento de lotes, tanques y procesos de vinificación en un solo panel.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card service-card h-100">
+          <div class="card-body">
+            <div class="service-icon"><i class="bi bi-qr-code"></i></div>
+            <h3 class="card-title h5">Trazabilidad digital</h3>
+            <p class="card-text">Cada lote queda documentado desde la planta hasta la botella, listo para certificaciones.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     NOSOTROS
+     ============================================================ -->
+<section class="about-section py-5" id="nosotros">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+      <div class="col-lg-5">
+        <div class="about-visual">
+          <img src="/Las-compuertas-Mendoza-scaled.jpg" alt="Viñedos en Las Compuertas, Mendoza">
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <h2 class="section-title">Hecho en Mendoza, para el viñedo real</h2>
+        <p>
+          Somos un equipo de ingeniería agronómica y desarrollo de software que conoce el viñedo
+          desde adentro. Construimos herramientas pensadas para el ritmo real de la finca, no al revés.
+        </p>
+        <ul class="about-list list-unstyled mt-3">
+          <li><i class="bi bi-check-circle-fill"></i> Integración con estaciones meteorológicas ya instaladas</li>
+          <li><i class="bi bi-check-circle-fill"></i> Soporte técnico en español, con guardia en época de vendimia</li>
+          <li><i class="bi bi-check-circle-fill"></i> Compatible con normas de trazabilidad vigentes</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     COMPONENTE BOOTSTRAP 3: ACCORDION — Preguntas frecuentes
+     ============================================================ -->
+<section class="faq-section py-5" id="preguntas" style="background:#fff;">
+  <div class="container">
+    <h2 class="section-title text-center">Preguntas frecuentes</h2>
+    <div class="row justify-content-center mt-4">
+      <div class="col-lg-8">
+        <div class="accordion" id="faqAccordion">
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                ¿Qué tamaño de viñedo necesito para usar VendimIA?
+              </button>
+            </h2>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Funciona desde fincas de pocas hectáreas hasta establecimientos grandes con varios cuarteles.
+                El sistema escala según la cantidad de sensores y cuarteles que se monitoreen.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                ¿Necesito instalar hardware especial?
+              </button>
+            </h2>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Si ya tenés estaciones meteorológicas o sensores, podemos integrarlos. Si no, ofrecemos
+                un kit propio de sensores de bajo consumo, fácil de instalar entre hileras.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                ¿Cómo se integra con la gestión actual de mi bodega?
+              </button>
+            </h2>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Exportamos datos en formatos estándar y ofrecemos integración directa con los sistemas
+                de gestión más usados en bodegas de la región.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                ¿Ofrecen soporte durante la vendimia?
+              </button>
+            </h2>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Sí, contamos con guardia técnica activa durante toda la temporada de cosecha,
+                cuando más se necesita que todo funcione.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     COMPONENTE BOOTSTRAP 4: FORMULARIO DE CONTACTO (form-control, validación)
+     ============================================================ -->
+<section class="contact-section py-5" id="contacto">
+  <div class="container">
+    <h2 class="section-title text-center">Hablemos de tu próxima vendimia</h2>
+    <p class="section-subtitle text-center">Contanos sobre tu finca o bodega y te respondemos en menos de 48&nbsp;horas.</p>
+
+    <div class="row gy-5 mt-4">
+      <div class="col-lg-5">
+        <div class="contact-info-item">
+          <i class="bi bi-geo-alt-fill"></i>
+          <div>Ciudad de Mendoza, Argentina</div>
+        </div>
+        <div class="contact-info-item">
+          <i class="bi bi-envelope-fill"></i>
+          <div>contacto@vendimia.ar</div>
+        </div>
+        <div class="contact-info-item">
+          <i class="bi bi-telephone-fill"></i>
+          <div>+54 261 555-0123</div>
+        </div>
+        <div class="mt-4">
+          <a href="#" class="social-link" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="social-link" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <!-- COMPONENTE BOOTSTRAP 5: ALERT, se muestra tras enviar el formulario -->
+        <div id="formAlert"></div>
+
+        <form id="contactForm" class="needs-validation" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="nombre" class="form-label">Nombre y apellido</label>
+              <input type="text" class="form-control" id="nombre" required>
+              <div class="invalid-feedback">Ingresá tu nombre.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" required>
+              <div class="invalid-feedback">Ingresá un email válido.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="finca" class="form-label">Finca / Bodega</label>
+              <input type="text" class="form-control" id="finca" placeholder="Opcional">
+            </div>
+            <div class="col-md-6">
+              <label for="consulta" class="form-label">Tipo de consulta</label>
+              <select class="form-select" id="consulta" required>
+                <option value="" selected disabled>Elegí una opción</option>
+                <option>Solicitar demo</option>
+                <option>Soporte técnico</option>
+                <option>Otro</option>
+              </select>
+              <div class="invalid-feedback">Seleccioná una opción.</div>
+            </div>
+            <div class="col-12">
+              <label for="mensaje" class="form-label">Mensaje</label>
+              <textarea class="form-control" id="mensaje" rows="4" required></textarea>
+              <div class="invalid-feedback">Contanos brevemente qué necesitás.</div>
+            </div>
+            <div class="col-12">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="acepto" required>
+                <label class="form-check-label" for="acepto">
+                  Acepto ser contactado por estos medios.
+                </label>
+                <div class="invalid-feedback">Necesitamos tu confirmación para poder responderte.</div>
+              </div>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-wine btn-lg">Enviar mensaje</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     COMPONENTE BOOTSTRAP 6: MODAL — Solicitud de demo
+     ============================================================ -->
+<div class="modal fade" id="demoModal" tabindex="-1" aria-labelledby="demoModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header" style="background-color: var(--wine); color:#fff;">
+        <h5 class="modal-title" id="demoModalLabel">Solicitar una demo</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <form id="demoForm">
+          <div class="mb-3">
+            <label for="demoNombre" class="form-label">Nombre y apellido</label>
+            <input type="text" class="form-control" id="demoNombre" required>
+          </div>
+          <div class="mb-3">
+            <label for="demoEmail" class="form-label">Email</label>
+            <input type="email" class="form-control" id="demoEmail" required>
+          </div>
+          <div class="mb-3">
+            <label for="demoFinca" class="form-label">Finca / Bodega</label>
+            <input type="text" class="form-control" id="demoFinca">
+          </div>
+          <div class="mb-1">
+            <label for="demoMensaje" class="form-label">Contanos brevemente tu caso</label>
+            <textarea class="form-control" id="demoMensaje" rows="3"></textarea>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-wine" data-bs-dismiss="modal">Cancelar</button>
+        <button type="button" class="btn btn-wine" id="demoSubmitBtn">Enviar solicitud</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     COMPONENTE BOOTSTRAP 7: TOAST — confirmación de la demo
+     ============================================================ -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1080;">
+  <div id="demoToast" class="toast align-items-center text-bg-success border-0" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="d-flex">
+      <div class="toast-body">
+        <i class="bi bi-check-circle me-2"></i> ¡Solicitud enviada! Te contactaremos a la brevedad.
+      </div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="site-footer pt-5 pb-4">
+  <div class="container">
+    <div class="row gy-4">
+      <div class="col-lg-4">
+        <h6><i class="bi bi-flower2 me-2"></i>VendimIA</h6>
+        <p class="small">Tecnología que acompaña cada ciclo del viñedo, de la brotación a la botella.</p>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Navegación</h6>
+        <ul class="list-unstyled small">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Más</h6>
+        <ul class="list-unstyled small">
+          <li><a href="#ciclo">El ciclo</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h6>Contacto</h6>
+        <p class="small mb-1">Ciudad de Mendoza, Argentina</p>
+        <p class="small mb-1">contacto@vendimia.ar</p>
+        <p class="small">+54 261 555-0123</p>
+      </div>
+    </div>
+    <hr class="footer-divider my-4">
+    <p class="text-center small mb-0">© 2026 VendimIA · Trabajo práctico académico</p>
+  </div>
+</footer>
+
+<!-- ============================================================
+     BOOTSTRAP JS (bundle incluye Popper, necesario para navbar,
+     accordion, modal y toast)
+     ============================================================ -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="/script.js"></script>
+
+</body>
+</html>

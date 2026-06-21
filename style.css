@@ -1,0 +1,282 @@
+  /* ===================== TOKENS DE DISEÑO ===================== */
+  :root{
+    --wine:        #6b1f2a;   /* bordó principal */
+    --wine-dark:   #3d0f17;   /* bordó oscuro, navbar/footer */
+    --wine-light:  #8a3240;
+    --olive:       #5c6b3f;   /* verde hoja de vid */
+    --gold:        #c9a13b;   /* dorado cosecha */
+    --gold-light:  #e3c172;
+    --cream:       #f7f2e7;   /* fondo cálido */
+    --ink:         #2b2420;   /* texto principal */
+    --muted:       #6e6258;
+  }
+
+  *{ scroll-behavior: smooth; }
+
+  body{
+    font-family: "Work Sans", system-ui, sans-serif;
+    color: var(--ink);
+    background-color: var(--cream);
+  }
+
+  h1, h2, h3, .section-title, .navbar-brand, .cycle-stage h3{
+    font-family: "Fraunces", "Georgia", serif;
+  }
+
+  .section-title{
+    font-weight: 700;
+    color: var(--wine-dark);
+    margin-bottom: .5rem;
+  }
+  .section-subtitle{
+    color: var(--muted);
+    max-width: 640px;
+    margin-inline: auto;
+  }
+  .text-gold-accent{ color: var(--gold); }
+  .badge-eyebrow{
+    display:inline-block;
+    font-size:.75rem;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    font-weight:600;
+    color: var(--wine-dark);
+    background: var(--gold-light);
+    padding:.35rem .75rem;
+    border-radius: 999px;
+  }
+
+  /* ===================== BOTONES PROPIOS ===================== */
+  .btn-wine{
+    background-color: var(--wine);
+    border-color: var(--wine);
+    color: #fff;
+  }
+  .btn-wine:hover, .btn-wine:focus{
+    background-color: var(--wine-dark);
+    border-color: var(--wine-dark);
+    color:#fff;
+  }
+  .btn-outline-wine{
+    border: 1px solid var(--wine);
+    color: var(--wine);
+    background: transparent;
+  }
+  .btn-outline-wine:hover{
+    background-color: var(--wine);
+    color:#fff;
+  }
+  .btn-gold{
+    background-color: var(--gold);
+    border-color: var(--gold);
+    color: var(--wine-dark);
+    font-weight:600;
+  }
+  .btn-gold:hover{
+    background-color: var(--gold-light);
+    border-color: var(--gold-light);
+    color: var(--wine-dark);
+  }
+
+  /* ===================== NAVBAR ===================== */
+  .navbar-vendimia{
+    background-color: var(--wine-dark);
+  }
+  .navbar-vendimia .nav-link{
+    color: rgba(255,255,255,.85);
+    font-weight:500;
+  }
+  .navbar-vendimia .nav-link:hover,
+  .navbar-vendimia .nav-link.active{
+    color: var(--gold-light);
+  }
+  .navbar-vendimia .navbar-brand{
+    color:#fff;
+    font-weight:700;
+    font-size:1.4rem;
+  }
+
+  /* ===================== HERO ===================== */
+  .hero-section{
+    background: linear-gradient(180deg, var(--wine-dark) 0%, var(--wine) 100%);
+    color: #fdf9f0;
+  }
+  .hero-section h1{
+    font-weight:800;
+    font-size: clamp(2.1rem, 4vw, 3.2rem);
+    line-height:1.12;
+  }
+  .hero-section .lead{
+    color: rgba(255,255,255,.85);
+  }
+  .hero-stats .stat-number{
+    display:block;
+    font-family:"Fraunces", serif;
+    font-weight:700;
+    font-size:1.6rem;
+    color: var(--gold-light);
+  }
+  .hero-stats .stat-label{
+    display:block;
+    font-size:.8rem;
+    color: rgba(255,255,255,.7);
+  }
+  .hero-visual{
+    height: 320px;
+    border-radius: 1rem;
+    background:
+      repeating-linear-gradient(
+        100deg,
+        rgba(201,161,59,.18) 0px,
+        rgba(201,161,59,.18) 14px,
+        transparent 14px,
+        transparent 64px
+      ),
+      linear-gradient(160deg, #4a141d 0%, #7a2a36 100%);
+    position: relative;
+    overflow:hidden;
+  }
+  .hero-visual i{
+    position:absolute;
+    color: rgba(255,255,255,.18);
+    font-size: 2.4rem;
+  }
+  .hero-visual i:nth-child(1){ top:18%; left:12%; }
+  .hero-visual i:nth-child(2){ top:55%; left:38%; font-size:3.2rem; }
+  .hero-visual i:nth-child(3){ top:25%; left:68%; }
+  .hero-visual i:nth-child(4){ top:68%; left:80%; font-size:1.8rem; }
+
+  /* ===================== CICLO DE LA VID (elemento distintivo) ===================== */
+  .cycle-stage{
+    position: relative;
+    background:#fff;
+    border-radius: .9rem;
+    padding: 1.75rem 1.25rem 1.5rem;
+    height:100%;
+    border-top: 4px solid var(--gold);
+    box-shadow: 0 8px 24px -16px rgba(43,36,32,.4);
+  }
+  .cycle-index{
+    position:absolute;
+    top:-14px; right:16px;
+    background: var(--wine-dark);
+    color: var(--gold-light);
+    font-family:"Fraunces", serif;
+    font-weight:700;
+    font-size:.85rem;
+    padding:.2rem .6rem;
+    border-radius:999px;
+  }
+  .cycle-stage i{
+    font-size:1.8rem;
+    color: var(--olive);
+  }
+  .cycle-stage h3{
+    font-size:1.15rem;
+    margin:.6rem 0 .4rem;
+    color: var(--wine-dark);
+  }
+  .cycle-stage p{
+    font-size:.92rem;
+    color: var(--muted);
+    margin-bottom:0;
+  }
+
+  /* ===================== SERVICIOS (cards) ===================== */
+  .service-card{
+    border: none;
+    border-radius: 1rem;
+    border-top: 4px solid var(--wine);
+    box-shadow: 0 10px 28px -18px rgba(43,36,32,.45);
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  .service-card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px -16px rgba(43,36,32,.5);
+  }
+  .service-icon{
+    width:54px; height:54px;
+    display:flex; align-items:center; justify-content:center;
+    border-radius: 50%;
+    background: var(--cream);
+    color: var(--wine);
+    font-size:1.4rem;
+    margin-bottom:.9rem;
+  }
+
+  /* ===================== NOSOTROS ===================== */
+  .about-visual{
+    height: 280px;
+    border-radius: 1rem;
+    background: linear-gradient(135deg, var(--olive), var(--wine-dark));
+    display:flex; align-items:center; justify-content:center;
+    overflow: hidden;
+  }
+  .about-visual i{ font-size:4rem; color: rgba(255,255,255,.85); }
+  .about-visual img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .about-list li{
+    display:flex; gap:.6rem; align-items:flex-start;
+    margin-bottom:.6rem;
+    color: var(--ink);
+  }
+  .about-list i{ color: var(--olive); margin-top:.2rem; }
+
+  /* ===================== FAQ / ACCORDION ===================== */
+  .accordion-button{
+    font-weight:600;
+    color: var(--wine-dark);
+  }
+  .accordion-button:not(.collapsed){
+    background-color: var(--cream);
+    color: var(--wine-dark);
+    box-shadow: inset 0 -1px 0 var(--gold);
+  }
+  .accordion-button:focus{
+    box-shadow: 0 0 0 .2rem rgba(107,31,42,.15);
+  }
+
+  /* ===================== CONTACTO ===================== */
+  .contact-section .form-control:focus,
+  .contact-section .form-select:focus{
+    border-color: var(--gold);
+    box-shadow: 0 0 0 .2rem rgba(201,161,59,.25);
+  }
+  .contact-info-item{
+    display:flex; gap:.75rem; align-items:flex-start;
+    margin-bottom:1.1rem;
+  }
+  .contact-info-item i{
+    color: var(--wine);
+    font-size:1.2rem;
+    margin-top:.15rem;
+  }
+  .social-link{
+    width:38px; height:38px;
+    display:inline-flex; align-items:center; justify-content:center;
+    border-radius:50%;
+    background: var(--wine);
+    color:#fff;
+    margin-right:.5rem;
+  }
+  .social-link:hover{ background: var(--gold); color: var(--wine-dark); }
+
+  /* ===================== FOOTER ===================== */
+  .site-footer{
+    background-color: var(--wine-dark);
+    color: rgba(255,255,255,.8);
+  }
+  .site-footer h6{
+    color:#fff;
+    font-weight:700;
+    margin-bottom:1rem;
+  }
+  .site-footer a{
+    color: rgba(255,255,255,.7);
+    text-decoration:none;
+  }
+  .site-footer a:hover{ color: var(--gold-light); }
+  .footer-divider{ border-color: rgba(255,255,255,.15); }
